@@ -1,6 +1,8 @@
 Reference : http://docs.pgbarman.org/release/1.5.0/
 
 1) System Requirements on barman server hereby called backup server:
+
+
 Linux/Unix
 Python 2.6 or 2.7
 Python modules:

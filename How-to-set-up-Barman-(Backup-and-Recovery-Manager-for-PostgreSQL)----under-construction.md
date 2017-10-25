@@ -4,9 +4,13 @@ Reference : http://docs.pgbarman.org/release/1.5.0/
 
 
 Linux/Unix
+
 Python 2.6 or 2.7
+
 Python modules:
+
 argcomplete
+
 argh >= 0.21.2
 psycopg2
 python-dateutil < 2.0 (since version 2.0 requires python3)

@@ -18,7 +18,7 @@ c) ii libpq5 9.3.5-1.pgdg12.4+1 PostgreSQL C client library
 5) sudo make
 6) sudo make install
 7) login into postgres to create extension of pg_repack:
-# CREATE EXTENSION pg_repack; 
+CREATE EXTENSION pg_repack; 
 
 8) export PATH=/usr/lib/postgresql/9.3/bin:$PATH
 9) confirm the version of pg_repack : pg_repack --version

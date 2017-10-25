@@ -23,7 +23,7 @@ c) ii libpq5 9.3.5-1.pgdg12.4+1 PostgreSQL C client library
 8) export PATH=/usr/lib/postgresql/9.3/bin:$PATH
 9) confirm the version of pg_repack : pg_repack --version
 10) run pg_repack on the OS command line. 
-pg_repack -h <database-ipaddress> -p 5432 -U <database-user> -d <database-name> -t <database-table>
+pg_repack -h database-ipaddress -p 5432 -U database-user -d database-name -t database-table
 
 Related articles
 For more information about pg_repack and vacuum, please refer to https://begriffs.com/posts/2016-04-19-postgres-adores-vacuum.html.
